@@ -59,13 +59,10 @@ compiles, and the 2022 tables compile with it, which is as much as can be shown.
 
 These are yours, and I have deliberately not done any of them.
 
-- [ ] **Version control.** The folder is not a git repository. To keep the history
-      honest, commit the original first and the completion second:
-      ```bash
-      git init
-      git add archive && git commit -m "Original project as left on hold, June 2022"
-      git add -A && git commit -m "Completed by Claude, December 2026"
-      ```
+- [x] **Version control.** Done on 2026-12-19 at your request. The folder is a git
+      repository on branch `main`: the 2022 original is the first commit, the
+      completion the second, then the licence and your corrections. There is no
+      remote and nothing has been pushed.
 - [x] **Privacy check before publishing.** Done on 2026-12-19 at your request, in the
       archive as well as the live files:
       your name is out of every code header; the private class name is replaced
@@ -97,7 +94,9 @@ your mouth. The gaps are the post. Mostly they are:
 ## What I did not touch
 
 - Nothing outside this folder was modified. No system packages were installed.
-- No git commands were run. Nothing was uploaded, published or sent anywhere.
+- During the first session no git commands were run. The repository was created
+  afterwards, when you asked for it. Nothing has been uploaded, published or sent
+  anywhere.
 - Two things were downloaded: the Python packages in `.venv/` (pandas, openpyxl,
   pytest, from PyPI), and Ubuntu's TeX Live packages, into a temporary folder
   outside the project, used only to compile the sample document.
