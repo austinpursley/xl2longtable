@@ -1,4 +1,4 @@
-# latex-py-auto-tables
+# xl2longtable
 
 *"A naive attempt at LaTeX table automation."*
 
@@ -9,7 +9,8 @@ the formatting by hand.
 
 ![A generated table with rotated headers, coloured cells and group rows](docs/images/sample-page-4.png)
 
-Started in 2021, put on hold in 2022, finished in December 2026 by an AI.
+Started in 2021 as `latex-py-auto-tables`, put on hold in 2022, finished and
+renamed in December 2026 by an AI.
 [The story is in `docs/`](docs/04-BLOG-DRAFT.md).
 
 ## Quick start

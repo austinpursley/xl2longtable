@@ -74,7 +74,10 @@ These are yours, and I have deliberately not done any of them.
       in these documents. The sample data itself is all invented.
 - [x] **A licence.** MIT, added on 2026-12-19 at your request. The copyright line
       in `LICENSE` uses your first name only; change it if you want your full name.
-- [ ] **A name and a home.** It is still in a folder called `000 - on hold`.
+- [x] **A name.** `xl2longtable`, chosen on 2026-12-19. The runner and the LaTeX
+      package keep their names (`autotables.py`, `autotables.sty`).
+- [ ] **A home.** It is still in a folder called `latex-py-auto-tables`, under
+      `000 - on hold`. Moving and renaming the folder is yours to do.
 - [ ] **Where it goes:** GitHub, your site, both, neither.
 
 ## 4. Write the parts of the story that are yours

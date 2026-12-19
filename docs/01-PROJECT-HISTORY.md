@@ -17,7 +17,8 @@ created and modified dates checked to be unchanged. Nothing else was changed.
 
 ## 1. What the project is
 
-**latex-py-auto-tables** turns Excel spreadsheets into LaTeX `longtable` code, so that
+**latex-py-auto-tables** (renamed **xl2longtable** in December 2026, after it was
+finished) turns Excel spreadsheets into LaTeX `longtable` code, so that
 tables in a LaTeX document can be maintained in Excel instead of typed by hand.
 
 The module's own first line describes it best:
