@@ -1,0 +1,76 @@
+{
+    "1_csv/combined_wb_parts_list.csv": {
+        "label": "tab:parts",
+        "caption": "Parts list. A long table with awkward characters: 50% & more, #4-40, C:\\temp",
+        "tabcolsep": "6pt",
+        "landscape": false,
+        "font_size": "normalsize",
+        "escape": "full",
+        "float_format": "{:.2f}",
+        "color": {},
+        "color_remove_text": {},
+        "column_overrides": {},
+        "config_header": "2_config/header_config.csv"
+    },
+    "1_csv/combined_wb_test_matrix_limits.csv": {
+        "label": "tab:limits",
+        "caption": "Measured voltages. A landscape table with a header spanning two columns",
+        "tabcolsep": "6pt",
+        "landscape": true,
+        "font_size": "small",
+        "escape": "full",
+        "float_format": "{:.2f}",
+        "color": {},
+        "color_remove_text": {},
+        "column_overrides": {},
+        "config_header": "2_config/header_config.csv"
+    },
+    "1_csv/combined_wb_test_matrix_results.csv": {
+        "label": "tab:results",
+        "caption": "Test results. Rotated headers, colored cells and group rows",
+        "tabcolsep": "6pt",
+        "landscape": false,
+        "font_size": "normalsize",
+        "escape": "full",
+        "float_format": "{:.2f}",
+        "color": {
+            "PASS": "green!20",
+            "FAIL": "red!30"
+        },
+        "color_remove_text": {
+            "N/A": "gray!40"
+        },
+        "column_overrides": {},
+        "config_header": "2_config/header_config.csv"
+    },
+    "1_csv/combined_wb_test_wb1.csv": {
+        "label": "tab:wb1",
+        "caption": "The first test table from 2021",
+        "tabcolsep": "6pt",
+        "landscape": false,
+        "font_size": "normalsize",
+        "escape": "full",
+        "float_format": "{:.2f}",
+        "color": {},
+        "color_remove_text": {},
+        "column_overrides": {
+            "Column 4": {
+                "halign_body": "l"
+            }
+        },
+        "config_header": "2_config/header_config.csv"
+    },
+    "1_csv/combined_wb_test_wb2.csv": {
+        "label": "tab:wb2",
+        "caption": "The second test table from 2021",
+        "tabcolsep": "6pt",
+        "landscape": false,
+        "font_size": "normalsize",
+        "escape": "full",
+        "float_format": "{:.2f}",
+        "color": {},
+        "color_remove_text": {},
+        "column_overrides": {},
+        "config_header": "2_config/header_config.csv"
+    }
+}

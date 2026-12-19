@@ -1,0 +1,12 @@
+Test,Requirement,Unit A,Unit B,Unit C,Remarks
+\multicolumn{6}{|l|}{\textbf{Group 1: Electrical}} \\ \hline,CMDCMDCMD,,,,
+T-01,Supply current < 150 mA,PASS,PASS,PASS,
+T-02,Output ripple < 20 mV,PASS,FAIL,PASS,"Unit B: 31 mV, C12 missing"
+T-03,Start-up time < 5 ms,PASS,PASS,PASS,
+\multicolumn{6}{|l|}{\textbf{Group 2: Environmental}} \\ \hline,CMDCMDCMD,,,,
+T-04,Operates at -20 °C,PASS,PASS,N/A,Unit C not fitted with heater
+T-05,Operates at +60 °C,PASS,PASS,N/A,
+T-06,Survives 1 m drop,FAIL,PASS,PASS,Unit A: connector cracked
+STOP,,,,,
+Scratch notes below the STOP row never reach the document.,,,,,
+Re-test T-02 after rework,ask about heater kit,,,,

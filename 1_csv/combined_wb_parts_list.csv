@@ -1,0 +1,46 @@
+Item,Part No.,Description,Qty,Unit Cost ($),Notes
+1,PCB_MAIN-01,"Main board, 4-layer, FR4",1,42.50,Rev C & later only
+2,CAP-0603-10U,"Capacitor, 10 μF, 16 V, X5R",24,0.08,Derate by 50%
+3,RES-0402-10K,"Resistor, 10 kΩ ±1%",120,0.01,
+4,REG-3V3,"Regulator, 3.3 V, 500 mA",2,1.15,ΔT < 40 °C at full load
+5,SCR-#4-40,"Screw, #4-40 x 1/4"", pan head",8,0.05,Torque: 5 in-lb
+6,CONN-USB-C,"Connector, USB-C, mid-mount",1,0.92,Lead time ~12 weeks
+7,XTAL-25M,"Crystal, 25 MHz, 10 ppm",1,0.60,Load cap {CL} = 8 pF
+8,MCU-STM-48,"Microcontroller, 48-pin QFN",1,6.80,Firmware in C:\builds\rel
+9,LED-GRN,"LED, green, 0603",4,0.04,Brightness ≥ 100 mcd
+10,FUSE-2A,"Fuse, 2 A, slow blow",1,0.31,I^2t rating: see datasheet
+11,LBL-SN,"Label, serial number",1,0.02,Format: SN|YYWW|####
+12,BAT-CR2032,"Battery, coin cell, 3 V",1,0.45,"Do not ship installed.
+Store below 30 °C."
+13,RES-0402-1R0,"Resistor, 1R0, 1%, 0402",10,0.01,
+14,RES-0402-4R7,"Resistor, 4R7, 1%, 0402",15,0.01,
+15,RES-0402-10R,"Resistor, 10R, 1%, 0402",20,0.01,
+16,RES-0402-22R,"Resistor, 22R, 1%, 0402",25,0.01,
+17,RES-0402-47R,"Resistor, 47R, 1%, 0402",10,0.01,
+18,RES-0402-100R,"Resistor, 100R, 1%, 0402",15,0.01,
+19,RES-0402-220R,"Resistor, 220R, 1%, 0402",20,0.01,
+20,RES-0402-470R,"Resistor, 470R, 1%, 0402",25,0.01,
+21,RES-0402-1K0,"Resistor, 1K0, 1%, 0402",10,0.01,
+22,RES-0402-2K2,"Resistor, 2K2, 1%, 0402",15,0.01,
+23,RES-0402-4K7,"Resistor, 4K7, 1%, 0402",20,0.01,
+24,RES-0402-22K,"Resistor, 22K, 1%, 0402",25,0.01,
+25,RES-0402-47K,"Resistor, 47K, 1%, 0402",10,0.01,
+26,RES-0402-100K,"Resistor, 100K, 1%, 0402",15,0.01,
+27,RES-0402-220K,"Resistor, 220K, 1%, 0402",20,0.01,
+28,RES-0402-470K,"Resistor, 470K, 1%, 0402",25,0.01,
+29,RES-0402-1M0,"Resistor, 1M0, 1%, 0402",10,0.01,
+30,RES-0402-2M2,"Resistor, 2M2, 1%, 0402",15,0.01,
+31,RES-0402-4M7,"Resistor, 4M7, 1%, 0402",20,0.01,
+32,RES-0402-10M,"Resistor, 10M, 1%, 0402",25,0.01,
+33,CAP-0603-1P0,"Capacitor, 1P0, 0603",4,0.02,Alt. source approved
+34,CAP-0603-10P,"Capacitor, 10P, 0603",6,0.03,
+35,CAP-0603-22P,"Capacitor, 22P, 0603",8,0.04,
+36,CAP-0603-100P,"Capacitor, 100P, 0603",10,0.05,
+37,CAP-0603-1N0,"Capacitor, 1N0, 0603",12,0.06,Alt. source approved
+38,CAP-0603-10N,"Capacitor, 10N, 0603",4,0.07,
+39,CAP-0603-100N,"Capacitor, 100N, 0603",6,0.08,
+40,CAP-0603-1U0,"Capacitor, 1U0, 0603",8,0.02,
+41,CAP-0603-2U2,"Capacitor, 2U2, 0603",10,0.03,Alt. source approved
+42,CAP-0603-4U7,"Capacitor, 4U7, 0603",12,0.04,
+43,CAP-0603-22U,"Capacitor, 22U, 0603",4,0.05,
+44,CAP-0603-47U,"Capacitor, 47U, 0603",6,0.06,

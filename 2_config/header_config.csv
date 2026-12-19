@@ -1,0 +1,27 @@
+col_name,width_body,width_head,halign_body,halign_head,valign_body,valign_head,multicol_head,vline,rotation_head,hpad_head,vpad_head
+default,5.0em,,c,,m,,1,|,0,0em,0.5em
+Item,2.5em,,c,,m,,1,|,0,0em,0.5em
+Part No.,7.5em,,l,,m,,1,|,0,0em,0.5em
+Description,11.5em,,l,,m,,1,|,0,0em,0.5em
+Qty,2.0em,,c,,m,,1,|,0,0em,0.5em
+Unit Cost ($),3.0em,,r,c,m,m,1,|,0,0em,0.5em
+Notes,10.0em,,l,,m,,1,|,0,0em,0.5em
+Parameter,5.5em,,c,,m,,1,|,0,0em,0.5em
+Condition,5.0em,,c,,m,,1,|,0,0em,0.5em
+Limits (V),3.0em,,c,,m,,2,|,0,0em,0.5em
+Delete,3.0em,,c,,m,,1,|,0,0em,0.5em
+Measured (V),5.0em,,c,,m,,1,|,0,0em,0.5em
+Margin (%),6.0em,,c,,m,,1,|,0,0em,0.5em
+Instrument,6.0em,,c,,m,,1,|,0,0em,0.5em
+Cal. Due,5.0em,,c,,m,,1,|,0,0em,0.5em
+Operator Notes,10.0em,,l,,m,,1,|,0,0em,0.5em
+Test,2.5em,,c,,m,,1,|,0,0em,0.5em
+Requirement,12.0em,,l,,m,,1,|,0,0em,0.5em
+Unit A,2.5em,,c,,m,,1,|,90,0em,0.5em
+Unit B,2.5em,,c,,m,,1,|,90,0em,0.5em
+Unit C,2.5em,,c,,m,,1,|,90,0em,0.5em
+Remarks,11.0em,,l,,m,,1,|,0,0em,0.5em
+Column 1,0.8em,,c,,m,,1,|,90,0em,0.5em
+Column 2,5.0em,,c,,m,,1,|,0,0em,0.5em
+Column 3,5.0em,,c,,m,,1,|,0,0em,0.5em
+Column 4,12.0em,,c,,m,,1,|,0,0em,0.5em

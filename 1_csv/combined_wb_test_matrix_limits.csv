@@ -1,0 +1,8 @@
+Parameter,Condition,Limits (V),Delete,Measured (V),Margin (%),Instrument,Cal. Due,Operator Notes
+& & \textit{min} & \textit{max} & & & & & \\ \hline,CMDCMDCMD,,,,,,,
+3V3 rail,No load,3.2,3.4,3.31,45,DMM-07,2027-03-01,
+3V3 rail,Full load,3.2,3.4,3.24,20,DMM-07,2027-03-01,Within limits
+5V0 rail,No load,4.8,5.2,5.02,45,DMM-07,2027-03-01,
+5V0 rail,Full load,4.8,5.2,4.83,7.5,DMM-07,2027-03-01,"Low margin, see T-02"
+VBAT,Cell at 3.0 V,2.9,3.1,2.98,40,DMM-11,2027-06-15,
+VREF,25 °C,1.24,1.26,1.25,50,DMM-11,2027-06-15,Ref. accuracy ±0.8%

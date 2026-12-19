@@ -1,0 +1,203 @@
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{autotables}
+
+\begin{document}
+
+% Number of columns
+\rcmd{\colNum}{6}
+% Define column widths
+\rcmd{\cwA}{2.5em}
+\rcmd{\cwB}{7.5em}
+\rcmd{\cwC}{11.5em}
+\rcmd{\cwD}{2.0em}
+\rcmd{\cwE}{3.0em}
+\rcmd{\cwF}{10.0em}
+\begin{longtable}[H]
+    {|\CM{\cwA}|\LM{\cwB}|\LM{\cwC}|\CM{\cwD}|\RM{\cwE}|\LM{\cwF}|}
+    \caption{Parts list. A long table with awkward characters: 50\% \& more, \#4-40, C:\textbackslash{}temp}
+    \label{tab:parts} \\ \hline
+\ltHeadFoot{\colNum}{
+    \lthc{|\CM{\cwA}|}{Item} &
+    \lthc{\LM{\cwB}|}{Part No.} &
+    \lthc{\LM{\cwC}|}{Description} &
+    \lthc{\CM{\cwD}|}{Qty} &
+    \lthc{\CM{\cwE}|}{Unit Cost (\$)} &
+    \lthc{\LM{\cwF}|}{Notes} 
+}
+1 & PCB\_MAIN-01 & Main board, 4-layer, FR4 & 1 & 42.50 & Rev C \& later only \\ \hline
+2 & CAP-0603-10U & Capacitor, 10 $\mu$F, 16 V, X5R & 24 & 0.08 & Derate by 50\% \\ \hline
+3 & RES-0402-10K & Resistor, 10 k$\Omega$ $\pm$1\% & 120 & 0.01 &  \\ \hline
+4 & REG-3V3 & Regulator, 3.3 V, 500 mA & 2 & 1.15 & $\Delta$T \textless{} 40 $^\circ$C at full load \\ \hline
+5 & SCR-\#4-40 & Screw, \#4-40 x 1/4", pan head & 8 & 0.05 & Torque: 5 in-lb \\ \hline
+6 & CONN-USB-C & Connector, USB-C, mid-mount & 1 & 0.92 & Lead time \textasciitilde{}12 weeks \\ \hline
+7 & XTAL-25M & Crystal, 25 MHz, 10 ppm & 1 & 0.60 & Load cap \{CL\} = 8 pF \\ \hline
+8 & MCU-STM-48 & Microcontroller, 48-pin QFN & 1 & 6.80 & Firmware in C:\textbackslash{}builds\textbackslash{}rel \\ \hline
+9 & LED-GRN & LED, green, 0603 & 4 & 0.04 & Brightness $\geq$ 100 mcd \\ \hline
+10 & FUSE-2A & Fuse, 2 A, slow blow & 1 & 0.31 & I\textasciicircum{}2t rating: see datasheet \\ \hline
+11 & LBL-SN & Label, serial number & 1 & 0.02 & Format: SN\textbar{}YYWW\textbar{}\#\#\#\# \\ \hline
+12 & BAT-CR2032 & Battery, coin cell, 3 V & 1 & 0.45 & Do not ship installed. \newline Store below 30 $^\circ$C. \\ \hline
+13 & RES-0402-1R0 & Resistor, 1R0, 1\%, 0402 & 10 & 0.01 &  \\ \hline
+14 & RES-0402-4R7 & Resistor, 4R7, 1\%, 0402 & 15 & 0.01 &  \\ \hline
+15 & RES-0402-10R & Resistor, 10R, 1\%, 0402 & 20 & 0.01 &  \\ \hline
+16 & RES-0402-22R & Resistor, 22R, 1\%, 0402 & 25 & 0.01 &  \\ \hline
+17 & RES-0402-47R & Resistor, 47R, 1\%, 0402 & 10 & 0.01 &  \\ \hline
+18 & RES-0402-100R & Resistor, 100R, 1\%, 0402 & 15 & 0.01 &  \\ \hline
+19 & RES-0402-220R & Resistor, 220R, 1\%, 0402 & 20 & 0.01 &  \\ \hline
+20 & RES-0402-470R & Resistor, 470R, 1\%, 0402 & 25 & 0.01 &  \\ \hline
+21 & RES-0402-1K0 & Resistor, 1K0, 1\%, 0402 & 10 & 0.01 &  \\ \hline
+22 & RES-0402-2K2 & Resistor, 2K2, 1\%, 0402 & 15 & 0.01 &  \\ \hline
+23 & RES-0402-4K7 & Resistor, 4K7, 1\%, 0402 & 20 & 0.01 &  \\ \hline
+24 & RES-0402-22K & Resistor, 22K, 1\%, 0402 & 25 & 0.01 &  \\ \hline
+25 & RES-0402-47K & Resistor, 47K, 1\%, 0402 & 10 & 0.01 &  \\ \hline
+26 & RES-0402-100K & Resistor, 100K, 1\%, 0402 & 15 & 0.01 &  \\ \hline
+27 & RES-0402-220K & Resistor, 220K, 1\%, 0402 & 20 & 0.01 &  \\ \hline
+28 & RES-0402-470K & Resistor, 470K, 1\%, 0402 & 25 & 0.01 &  \\ \hline
+29 & RES-0402-1M0 & Resistor, 1M0, 1\%, 0402 & 10 & 0.01 &  \\ \hline
+30 & RES-0402-2M2 & Resistor, 2M2, 1\%, 0402 & 15 & 0.01 &  \\ \hline
+31 & RES-0402-4M7 & Resistor, 4M7, 1\%, 0402 & 20 & 0.01 &  \\ \hline
+32 & RES-0402-10M & Resistor, 10M, 1\%, 0402 & 25 & 0.01 &  \\ \hline
+33 & CAP-0603-1P0 & Capacitor, 1P0, 0603 & 4 & 0.02 & Alt. source approved \\ \hline
+34 & CAP-0603-10P & Capacitor, 10P, 0603 & 6 & 0.03 &  \\ \hline
+35 & CAP-0603-22P & Capacitor, 22P, 0603 & 8 & 0.04 &  \\ \hline
+36 & CAP-0603-100P & Capacitor, 100P, 0603 & 10 & 0.05 &  \\ \hline
+37 & CAP-0603-1N0 & Capacitor, 1N0, 0603 & 12 & 0.06 & Alt. source approved \\ \hline
+38 & CAP-0603-10N & Capacitor, 10N, 0603 & 4 & 0.07 &  \\ \hline
+39 & CAP-0603-100N & Capacitor, 100N, 0603 & 6 & 0.08 &  \\ \hline
+40 & CAP-0603-1U0 & Capacitor, 1U0, 0603 & 8 & 0.02 &  \\ \hline
+41 & CAP-0603-2U2 & Capacitor, 2U2, 0603 & 10 & 0.03 & Alt. source approved \\ \hline
+42 & CAP-0603-4U7 & Capacitor, 4U7, 0603 & 12 & 0.04 &  \\ \hline
+43 & CAP-0603-22U & Capacitor, 22U, 0603 & 4 & 0.05 &  \\ \hline
+44 & CAP-0603-47U & Capacitor, 47U, 0603 & 6 & 0.06 &  \\ \hline
+
+\end{longtable}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{landscape}
+\begin{rotatepage}
+\begin{small}
+% Number of columns
+\rcmd{\colNum}{9}
+% Define column widths
+\rcmd{\cwA}{5.5em}
+\rcmd{\cwB}{5.0em}
+\rcmd{\cwC}{3.0em}
+\rcmd{\cwD}{3.0em}
+\rcmd{\cwE}{5.0em}
+\rcmd{\cwF}{6.0em}
+\rcmd{\cwG}{6.0em}
+\rcmd{\cwH}{5.0em}
+\rcmd{\cwI}{10.0em}
+\begin{longtable}[H]
+    {|\CM{\cwA}|\CM{\cwB}|\CM{\cwC}|\CM{\cwD}|\CM{\cwE}|\CM{\cwF}|\CM{\cwG}|\CM{\cwH}|\LM{\cwI}|}
+    \caption{Measured voltages. A landscape table with a header spanning two columns}
+    \label{tab:limits} \\ \hline
+\ltHeadFoot{\colNum}{
+    \lthc{|\CM{\cwA}|}{Parameter} &
+    \lthc{\CM{\cwB}|}{Condition} &
+    \lthcMulti{2}{\CM{\dimexpr\cwC+\cwD+2\tabcolsep+1\arrayrulewidth\relax}|}{Limits (V)} &
+    \lthc{\CM{\cwE}|}{Measured (V)} &
+    \lthc{\CM{\cwF}|}{Margin (\%)} &
+    \lthc{\CM{\cwG}|}{Instrument} &
+    \lthc{\CM{\cwH}|}{Cal. Due} &
+    \lthc{\LM{\cwI}|}{Operator Notes} 
+}
+& & \textit{min} & \textit{max} & & & & & \\ \hline
+3V3 rail & No load & 3.2 & 3.4 & 3.31 & 45 & DMM-07 & 2027-03-01 &  \\ \hline
+3V3 rail & Full load & 3.2 & 3.4 & 3.24 & 20 & DMM-07 & 2027-03-01 & Within limits \\ \hline
+5V0 rail & No load & 4.8 & 5.2 & 5.02 & 45 & DMM-07 & 2027-03-01 &  \\ \hline
+5V0 rail & Full load & 4.8 & 5.2 & 4.83 & 7.5 & DMM-07 & 2027-03-01 & Low margin, see T-02 \\ \hline
+VBAT & Cell at 3.0 V & 2.9 & 3.1 & 2.98 & 40 & DMM-11 & 2027-06-15 &  \\ \hline
+VREF & 25 $^\circ$C & 1.24 & 1.26 & 1.25 & 50 & DMM-11 & 2027-06-15 & Ref. accuracy $\pm$0.8\% \\ \hline
+
+\end{longtable}
+\end{small}
+\end{rotatepage}
+\end{landscape}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Number of columns
+\rcmd{\colNum}{6}
+% Define column widths
+\rcmd{\cwA}{2.5em}
+\rcmd{\cwB}{12.0em}
+\rcmd{\cwC}{2.5em}
+\rcmd{\cwD}{2.5em}
+\rcmd{\cwE}{2.5em}
+\rcmd{\cwF}{11.0em}
+\begin{longtable}[H]
+    {|\CM{\cwA}|\LM{\cwB}|\CM{\cwC}|\CM{\cwD}|\CM{\cwE}|\LM{\cwF}|}
+    \caption{Test results. Rotated headers, colored cells and group rows}
+    \label{tab:results} \\ \hline
+\ltHeadFoot{\colNum}{
+    \lthc{|\CM{\cwA}|}{Test} &
+    \lthc{\LM{\cwB}|}{Requirement} &
+    \lthcRot{\CM{\cwC}|}{Unit A}{0.5em} &
+    \lthcRot{\CM{\cwD}|}{Unit B}{0.5em} &
+    \lthcRot{\CM{\cwE}|}{Unit C}{0.5em} &
+    \lthc{\LM{\cwF}|}{Remarks} 
+}
+\multicolumn{6}{|l|}{\textbf{Group 1: Electrical}} \\ \hline
+T-01 & Supply current \textless{} 150 mA & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} &  \\ \hline
+T-02 & Output ripple \textless{} 20 mV & \cellcolor{green!20}{PASS} & \cellcolor{red!30}{FAIL} & \cellcolor{green!20}{PASS} & Unit B: 31 mV, C12 missing \\ \hline
+T-03 & Start-up time \textless{} 5 ms & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} &  \\ \hline
+\multicolumn{6}{|l|}{\textbf{Group 2: Environmental}} \\ \hline
+T-04 & Operates at -20 $^\circ$C & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} & \cellcolor{gray!40}{} & Unit C not fitted with heater \\ \hline
+T-05 & Operates at +60 $^\circ$C & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} & \cellcolor{gray!40}{} &  \\ \hline
+T-06 & Survives 1 m drop & \cellcolor{red!30}{FAIL} & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} & Unit A: connector cracked \\ \hline
+
+\end{longtable}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Number of columns
+\rcmd{\colNum}{4}
+% Define column widths
+\rcmd{\cwA}{0.8em}
+\rcmd{\cwB}{5.0em}
+\rcmd{\cwC}{5.0em}
+\rcmd{\cwD}{12.0em}
+\begin{longtable}[H]
+    {|\CM{\cwA}|\CM{\cwB}|\CM{\cwC}|\LM{\cwD}|}
+    \caption{The first test table from 2021}
+    \label{tab:wb1} \\ \hline
+\ltHeadFoot{\colNum}{
+    \lthcRot{|\CM{\cwA}|}{Column 1}{0.5em} &
+    \lthc{\CM{\cwB}|}{Column 2} &
+    \lthc{\CM{\cwC}|}{Column 3} &
+    \lthc{\LM{\cwD}|}{Column 4} 
+}
+1 & This is a test. & Hello World & test test test test test test test test \\ \hline
+2 & This is a also a test. & Hello World 2 & heasdlkfja;dskfja;sdkfj;sdf \\ \hline
+
+\end{longtable}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Number of columns
+\rcmd{\colNum}{4}
+% Define column widths
+\rcmd{\cwA}{0.8em}
+\rcmd{\cwB}{5.0em}
+\rcmd{\cwC}{5.0em}
+\rcmd{\cwD}{12.0em}
+\begin{longtable}[H]
+    {|\CM{\cwA}|\CM{\cwB}|\CM{\cwC}|\CM{\cwD}|}
+    \caption{The second test table from 2021}
+    \label{tab:wb2} \\ \hline
+\ltHeadFoot{\colNum}{
+    \lthcRot{|\CM{\cwA}|}{Column 1}{0.5em} &
+    \lthc{\CM{\cwB}|}{Column 2} &
+    \lthc{\CM{\cwC}|}{Column 3} &
+    \lthc{\CM{\cwD}|}{Column 4} 
+}
+1 & This is a test. & Hello World & test test test test test test test test \\ \hline
+2 & This is a also a test. & Hello World 2 & heasdlkfja;dskfja;sdkfj;sdf \\ \hline
+3 & third wb & test & test 22222 \\ \hline
+
+\end{longtable}
+
+\end{document}

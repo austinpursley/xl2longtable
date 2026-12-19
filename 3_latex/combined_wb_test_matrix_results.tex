@@ -1,0 +1,31 @@
+% Number of columns
+\rcmd{\colNum}{6}
+% Define column widths
+\rcmd{\cwA}{2.5em}
+\rcmd{\cwB}{12.0em}
+\rcmd{\cwC}{2.5em}
+\rcmd{\cwD}{2.5em}
+\rcmd{\cwE}{2.5em}
+\rcmd{\cwF}{11.0em}
+\begin{longtable}[H]
+    {|\CM{\cwA}|\LM{\cwB}|\CM{\cwC}|\CM{\cwD}|\CM{\cwE}|\LM{\cwF}|}
+    \caption{Test results. Rotated headers, colored cells and group rows}
+    \label{tab:results} \\ \hline
+\ltHeadFoot{\colNum}{
+    \lthc{|\CM{\cwA}|}{Test} &
+    \lthc{\LM{\cwB}|}{Requirement} &
+    \lthcRot{\CM{\cwC}|}{Unit A}{0.5em} &
+    \lthcRot{\CM{\cwD}|}{Unit B}{0.5em} &
+    \lthcRot{\CM{\cwE}|}{Unit C}{0.5em} &
+    \lthc{\LM{\cwF}|}{Remarks} 
+}
+\multicolumn{6}{|l|}{\textbf{Group 1: Electrical}} \\ \hline
+T-01 & Supply current \textless{} 150 mA & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} &  \\ \hline
+T-02 & Output ripple \textless{} 20 mV & \cellcolor{green!20}{PASS} & \cellcolor{red!30}{FAIL} & \cellcolor{green!20}{PASS} & Unit B: 31 mV, C12 missing \\ \hline
+T-03 & Start-up time \textless{} 5 ms & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} &  \\ \hline
+\multicolumn{6}{|l|}{\textbf{Group 2: Environmental}} \\ \hline
+T-04 & Operates at -20 $^\circ$C & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} & \cellcolor{gray!40}{} & Unit C not fitted with heater \\ \hline
+T-05 & Operates at +60 $^\circ$C & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} & \cellcolor{gray!40}{} &  \\ \hline
+T-06 & Survives 1 m drop & \cellcolor{red!30}{FAIL} & \cellcolor{green!20}{PASS} & \cellcolor{green!20}{PASS} & Unit A: connector cracked \\ \hline
+
+\end{longtable}

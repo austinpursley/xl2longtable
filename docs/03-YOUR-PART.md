@@ -1,0 +1,100 @@
+# Your part
+
+*Written 2026-12-19 by Claude, for Austin. This is the hand-back: what only you can
+do from here, in the order I would do it.*
+
+The code is finished and tested. What is left is everything that needs the
+person whose project it is: checking my guesses against your memory, deciding
+what happens to it, and telling the story.
+
+## 1. Check it (about 20 minutes)
+
+- [ ] **Look at the result.** Open [`3_latex/document.pdf`](../3_latex/document.pdf).
+      Five tables, four pages. Is that what you were trying to build in 2022?
+- [ ] **Compile it on a real LaTeX.** I compiled with a TeX I assembled in a temp
+      folder, which only has bitmap fonts. Upload the contents of `3_latex/` to
+      Overleaf, or on a machine with TeX Live:
+      `python autotables.py pdf`
+      Expect 4 pages and no errors. If it fails, the last 3,000 characters of the
+      log are printed.
+- [ ] **Run the tests yourself.**
+      `python -m venv .venv && .venv/bin/pip install -r requirements-dev.txt && .venv/bin/python -m pytest`
+      Expect `63 passed`, or `57 passed, 6 skipped` without LaTeX. (A `.venv` I
+      made is already in the folder; delete it or use it.)
+- [ ] **Read the diff of your own code.** I kept 70% of `latex_tools.py` line for
+      line, and every function name.
+      `diff -u archive/2022-original/latex_tools.py tools_latex.py | less`
+      The question is not "is it correct", the tests cover that. It is "is this
+      still mine?" If a change reads like someone else's taste, say so.
+- [ ] **Try it on a real spreadsheet.** The sample data is invented. One real
+      workbook of yours will find things forty invented rows did not.
+
+## 2. Correct my guesses
+
+I worked from the files alone. These are the places where I inferred something
+only you know. Each is marked as an inference where it appears; fix them in
+[01-PROJECT-HISTORY.md](01-PROJECT-HISTORY.md) before anything is published.
+
+| My guess | Where | Right? |
+|---|---|---|
+| Built for writing long technical documents at work, against a private document class | History §1 | |
+| Written in Spyder on Windows | History §1 | |
+| June 3rd 2022 was the last day of real work | History §2 | |
+| It stopped because it already worked for you, and the rest was polish for other people | History §3 | |
+| `color` / `color_remove_text` map *cell text → colour*, the second one blanking the text (for status blocks) | Plan, judgment calls | |
+| `rotatepage` in your class rotated the page in the PDF viewer | `autotables.sty` | |
+| Treating a lone `-` as a blank cell was deliberate | `tools_latex.NA_VALUES` | |
+| The `[H]` on `longtable` was habit rather than something your class gave meaning to | Plan, judgment calls | |
+
+If you still have the class file, the best check of all is to compile the
+generated tables against it. `autotables.sty` uses `\providecommand`, so the two
+should load together with your class's definitions taking priority.
+
+## 3. Decide
+
+These are yours, and I have deliberately not done any of them.
+
+- [ ] **Version control.** The folder is not a git repository. To keep the history
+      honest, commit the original first and the completion second:
+      ```bash
+      git init
+      git add archive && git commit -m "Original project as left on hold, June 2022"
+      git add -A && git commit -m "Completed by Claude, December 2026"
+      ```
+- [x] **Privacy check before publishing.** Done on 2026-12-19 at your request, in the
+      archive as well as the live files:
+      your name is out of every code header; the private class name is replaced
+      with `myreportclass`; and the Excel workbooks no longer carry an author, the
+      path they were last saved to (which named an employer and a work account),
+      or printer settings. The git history was recreated so none of it is in any
+      commit. A scan of every file, including inside the workbooks, finds no
+      trace. Still there by design: your name as git commit author, and "Austin"
+      in these documents. The sample data itself is all invented.
+- [ ] **A licence.** There is none, which legally means "all rights reserved".
+      MIT is the usual choice for a tool like this.
+- [ ] **A name and a home.** It is still in a folder called `000 - on hold`.
+- [ ] **Where it goes:** GitHub, your site, both, neither.
+
+## 4. Write the parts of the story that are yours
+
+[04-BLOG-DRAFT.md](04-BLOG-DRAFT.md) is a full draft. I wrote everything I could
+vouch for: what was in the folder, what I did, what went wrong. I left marked
+gaps for everything I could not know, and I have not put feelings or memories in
+your mouth. The gaps are the post. Mostly they are:
+
+- Why you started this, and what the tables were for.
+- What it was like to stop, and to have a folder called "on hold".
+- What you expected when you typed the prompt, and what you thought when you
+  opened the result.
+- Whether it is still your project. You are the only one who can answer that, and
+  it is the question a reader will most want answered.
+
+## What I did not touch
+
+- Nothing outside this folder was modified. No system packages were installed.
+- No git commands were run. Nothing was uploaded, published or sent anywhere.
+- Two things were downloaded: the Python packages in `.venv/` (pandas, openpyxl,
+  pytest, from PyPI), and Ubuntu's TeX Live packages, into a temporary folder
+  outside the project, used only to compile the sample document.
+- `archive/2022-original/` is your project as I found it, apart from the
+  redactions above. A test checks its checksums on every run.

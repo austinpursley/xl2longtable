@@ -1,0 +1,41 @@
+\begin{landscape}
+\begin{rotatepage}
+\begin{small}
+% Number of columns
+\rcmd{\colNum}{9}
+% Define column widths
+\rcmd{\cwA}{5.5em}
+\rcmd{\cwB}{5.0em}
+\rcmd{\cwC}{3.0em}
+\rcmd{\cwD}{3.0em}
+\rcmd{\cwE}{5.0em}
+\rcmd{\cwF}{6.0em}
+\rcmd{\cwG}{6.0em}
+\rcmd{\cwH}{5.0em}
+\rcmd{\cwI}{10.0em}
+\begin{longtable}[H]
+    {|\CM{\cwA}|\CM{\cwB}|\CM{\cwC}|\CM{\cwD}|\CM{\cwE}|\CM{\cwF}|\CM{\cwG}|\CM{\cwH}|\LM{\cwI}|}
+    \caption{Measured voltages. A landscape table with a header spanning two columns}
+    \label{tab:limits} \\ \hline
+\ltHeadFoot{\colNum}{
+    \lthc{|\CM{\cwA}|}{Parameter} &
+    \lthc{\CM{\cwB}|}{Condition} &
+    \lthcMulti{2}{\CM{\dimexpr\cwC+\cwD+2\tabcolsep+1\arrayrulewidth\relax}|}{Limits (V)} &
+    \lthc{\CM{\cwE}|}{Measured (V)} &
+    \lthc{\CM{\cwF}|}{Margin (\%)} &
+    \lthc{\CM{\cwG}|}{Instrument} &
+    \lthc{\CM{\cwH}|}{Cal. Due} &
+    \lthc{\LM{\cwI}|}{Operator Notes} 
+}
+& & \textit{min} & \textit{max} & & & & & \\ \hline
+3V3 rail & No load & 3.2 & 3.4 & 3.31 & 45 & DMM-07 & 2027-03-01 &  \\ \hline
+3V3 rail & Full load & 3.2 & 3.4 & 3.24 & 20 & DMM-07 & 2027-03-01 & Within limits \\ \hline
+5V0 rail & No load & 4.8 & 5.2 & 5.02 & 45 & DMM-07 & 2027-03-01 &  \\ \hline
+5V0 rail & Full load & 4.8 & 5.2 & 4.83 & 7.5 & DMM-07 & 2027-03-01 & Low margin, see T-02 \\ \hline
+VBAT & Cell at 3.0 V & 2.9 & 3.1 & 2.98 & 40 & DMM-11 & 2027-06-15 &  \\ \hline
+VREF & 25 $^\circ$C & 1.24 & 1.26 & 1.25 & 50 & DMM-11 & 2027-06-15 & Ref. accuracy $\pm$0.8\% \\ \hline
+
+\end{longtable}
+\end{small}
+\end{rotatepage}
+\end{landscape}

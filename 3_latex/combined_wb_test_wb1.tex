@@ -1,0 +1,21 @@
+% Number of columns
+\rcmd{\colNum}{4}
+% Define column widths
+\rcmd{\cwA}{0.8em}
+\rcmd{\cwB}{5.0em}
+\rcmd{\cwC}{5.0em}
+\rcmd{\cwD}{12.0em}
+\begin{longtable}[H]
+    {|\CM{\cwA}|\CM{\cwB}|\CM{\cwC}|\LM{\cwD}|}
+    \caption{The first test table from 2021}
+    \label{tab:wb1} \\ \hline
+\ltHeadFoot{\colNum}{
+    \lthcRot{|\CM{\cwA}|}{Column 1}{0.5em} &
+    \lthc{\CM{\cwB}|}{Column 2} &
+    \lthc{\CM{\cwC}|}{Column 3} &
+    \lthc{\LM{\cwD}|}{Column 4} 
+}
+1 & This is a test. & Hello World & test test test test test test test test \\ \hline
+2 & This is a also a test. & Hello World 2 & heasdlkfja;dskfja;sdkfj;sdf \\ \hline
+
+\end{longtable}

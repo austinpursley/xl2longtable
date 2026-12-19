@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# LaTeX build files (the .tex files and document.pdf in 3_latex/ are kept)
+3_latex/*.aux
+3_latex/*.log
+3_latex/*.fls
+3_latex/*.fdb_latexmk
+3_latex/*.out
+3_latex/*.lot
+# Excel lock files
+~$*
+# editor swap files
+*.swp
+*.swo
