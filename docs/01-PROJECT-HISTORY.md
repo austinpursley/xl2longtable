@@ -60,18 +60,34 @@ in `header_config.csv`, which you can open in Excel and edit as a grid:
 
 ### Who it was for
 
-Inference, from the code: this was built for a workplace that wrote long technical
-documents in LaTeX using a private document class. `step3_csv_to_latex.py` wraps its
+*Confirmed by Austin on 2026-12-19; the first version of this section was my
+inference from the code.*
+
+It was built at work, for long technical documents written in LaTeX: mostly test
+plans and test reports. Those documents had to use a particular house table style,
+fully ruled with a shaded header row, and that requirement is partly where the
+project came from. In Austin's words it was "a messy problem to simplify", because
+the style was "something more you would want out of an Excel sheet or data
+visualizer, not a report". Given the choice he would have used `booktabs`.
+
+That explains the shape of the code. The tables were going to look like
+spreadsheets whatever happened, so the tool lets them *be* spreadsheets and
+generates the heavy LaTeX that the style demands.
+
+The style lived in a private document class. `step3_csv_to_latex.py` wraps its
 output in `\documentclass[class=myreportclass, ...]{standalone}` (the real class name is
 redacted), and the generated
 tables call macros (`\CM`, `\lthc`, `\ltHeadFoot`, `\rcmd`, `\cwA`…) that are not
 standard LaTeX and are not defined anywhere in this folder. They lived in that class
 file. The Python only records them as comments, under headings like
-*"Should be defined in ur LaTex code, class file, w/e"*.
+*"Should be defined in ur LaTex code, class file, w/e"*. Austin no longer has the
+class file, so those comments are the only surviving record of it, and
+`latex/autotables.sty` is a reconstruction from them.
 
-The `# -*- coding: utf-8 -*-` / `Created on … / @author:` file headers are the Spyder
-IDE's default template, and the code normalises Windows path separators
-(`f.replace("\\","/")`) throughout, so it was written in Spyder on Windows.
+It was written in Spyder (confirmed), probably on Windows (as he remembers it). The
+`# -*- coding: utf-8 -*-` / `Created on … / @author:` file headers are Spyder's
+default template, and the code normalises Windows path separators
+(`f.replace("\\","/")`) throughout.
 
 ---
 
@@ -259,11 +275,27 @@ data, and the project stopped at the edges.
 16. Test data is three tables of "Hello World". Nothing exercises a long table, a
     special character, a number, a blank cell, landscape, or any of the magic cells.
 
-### My read on why it stopped
+### Why it stopped
 
-Not asked, but the evidence suggests it: the tool had reached the point where it did
+**My guess, written before asking:** the tool had reached the point where it did
 its job for the author, on the author's machine, with the author's class file. Every
 remaining item was either polish for *other* users (docs, a preamble, tests) or a
 refactor whose payoff was tidiness. That is the classic place for a personal tool to
 go quiet, and June 3rd 2022 has the look of an evening where a redesign was started
 and real life resumed the next morning.
+
+**What Austin says (2026-12-19):** partly right, for a different reason. He did
+stop at the polish, but the polish was the point: he wanted to tidy it up and
+write a post about it, and never did. As far as he remembers, another Python +
+LaTeX project caught his attention. The June 3rd date matches his memory of the
+timeline.
+
+So the project was not abandoned as finished-enough. It was waiting to be written
+up. Four and a half years later the write-up is the thing that got it finished.
+
+**The `[H]`.** I had guessed the `[H]` on every `\begin{longtable}` was habit,
+since `longtable` ignores it. Austin thinks he remembers finding that out himself:
+it came from the way a senior colleague's tables had been copied and pasted, and
+it stayed. It is still in the output, because removing it would break the
+character-for-character regression test, and now also because it is a fossil
+worth keeping.

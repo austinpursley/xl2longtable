@@ -9,6 +9,8 @@ what happens to it, and telling the story.
 
 ## 1. Check it (about 20 minutes)
 
+*You reported on 2026-12-19 that you had checked the work to your satisfaction.*
+
 - [ ] **Look at the result.** Open [`3_latex/document.pdf`](../3_latex/document.pdf).
       Five tables, four pages. Is that what you were trying to build in 2022?
 - [ ] **Compile it on a real LaTeX.** I compiled with a TeX I assembled in a temp
@@ -29,26 +31,29 @@ what happens to it, and telling the story.
 - [ ] **Try it on a real spreadsheet.** The sample data is invented. One real
       workbook of yours will find things forty invented rows did not.
 
-## 2. Correct my guesses
+## 2. Correct my guesses (done)
 
 I worked from the files alone. These are the places where I inferred something
 only you know. Each is marked as an inference where it appears; fix them in
 [01-PROJECT-HISTORY.md](01-PROJECT-HISTORY.md) before anything is published.
 
-| My guess | Where | Right? |
+| My guess | Where | Your answer (2026-12-19) |
 |---|---|---|
-| Built for writing long technical documents at work, against a private document class | History §1 | |
-| Written in Spyder on Windows | History §1 | |
-| June 3rd 2022 was the last day of real work | History §2 | |
-| It stopped because it already worked for you, and the rest was polish for other people | History §3 | |
-| `color` / `color_remove_text` map *cell text → colour*, the second one blanking the text (for status blocks) | Plan, judgment calls | |
-| `rotatepage` in your class rotated the page in the PDF viewer | `autotables.sty` | |
-| Treating a lone `-` as a blank cell was deliberate | `tools_latex.NA_VALUES` | |
-| The `[H]` on `longtable` was habit rather than something your class gave meaning to | Plan, judgment calls | |
+| Built for writing long technical documents at work, against a private document class | History §1 | **Yes.** Mostly test plans and test reports, in a required house table style. You would have used `booktabs` if you could |
+| Written in Spyder on Windows | History §1 | **Spyder, yes.** Windows, probably |
+| June 3rd 2022 was the last day of real work | History §2 | **Matches** your memory of the timeline |
+| It stopped because it already worked for you, and the rest was polish for other people | History §3 | **Partly.** You meant to polish it and write a post, never did, and another Python + LaTeX project took your attention |
+| `color` / `color_remove_text` map *cell text → colour*, the second one blanking the text (for status blocks) | Plan, judgment calls | Seems right; not a clear memory |
+| `rotatepage` in your class rotated the page in the PDF viewer | `autotables.sty` | Seems right; not a clear memory |
+| Treating a lone `-` as a blank cell was deliberate | `tools_latex.NA_VALUES` | Seems right; not a clear memory |
+| The `[H]` on `longtable` was habit rather than something your class gave meaning to | Plan, judgment calls | **Yes, you think.** Habit picked up from a senior colleague's copy-pasted tables |
 
-If you still have the class file, the best check of all is to compile the
-generated tables against it. `autotables.sty` uses `\providecommand`, so the two
-should load together with your class's definitions taking priority.
+The history document has been updated with these. Three rows are "seems right"
+rather than confirmed, and the documents say so wherever they rely on them.
+
+You don't have the class file any more, so the generated tables cannot be checked
+against it. `autotables.sty` is a reconstruction from the comments in your code. It
+compiles, and the 2022 tables compile with it, which is as much as can be shown.
 
 ## 3. Decide
 
