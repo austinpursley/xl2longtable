@@ -1,0 +1,8 @@
+col_name,width_body,width_head,halign_body,halign_head,valign_body,valign_head,multicol_head,vline,rotated
+default,5.0em,,c,,m,,1,|,FALSE
+Column 1,0.8em,,c,,m,,1,|,TRUE
+Column 2,4.0em,,c,,m,,1,|,FALSE
+Column 3,4.0em,,c,,m,,1,|,FALSE
+Column 4,13.5em,,c,,m,,1,|,FALSE
+Column 5,5.0em,,c,,m,,1,|,FALSE
+Column 6,5.0em,,c,,m,,1,|,FALSE

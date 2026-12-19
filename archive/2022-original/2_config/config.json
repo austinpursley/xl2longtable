@@ -1,0 +1,26 @@
+{
+    "1_csv/combined_wb_test_wb1.csv": {
+        "label": "tab:combined_wb_test_wb1",
+        "caption": "caption for combined_wb_test_wb1",
+        "tabcolsep": "6pt",
+        "landscape": false,
+        "font_size": "normalsize",
+        "config_header": "2_config/header_config.csv"
+    },
+    "1_csv/combined_wb_test_wb2 - Copy.csv": {
+        "label": "tab:combined_wb_test_wb2 - Copy",
+        "caption": "caption for combined_wb_test_wb2 - Copy",
+        "tabcolsep": "6pt",
+        "landscape": false,
+        "font_size": "normalsize",
+        "config_header": "2_config/header_config.csv"
+    },
+    "1_csv/combined_wb_test_wb2.csv": {
+        "label": "tab:combined_wb_test_wb2",
+        "caption": "caption for combined_wb_test_wb2",
+        "tabcolsep": "6pt",
+        "landscape": false,
+        "font_size": "normalsize",
+        "config_header": "2_config/header_config.csv"
+    }
+}
