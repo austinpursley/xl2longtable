@@ -76,8 +76,10 @@ These are yours, and I have deliberately not done any of them.
       in `LICENSE` uses your first name only; change it if you want your full name.
 - [x] **A name.** `xl2longtable`, chosen on 2026-12-19. The runner and the LaTeX
       package keep their names (`autotables.py`, `autotables.sty`).
-- [ ] **A home.** It is still in a folder called `latex-py-auto-tables`, under
-      `000 - on hold`. Moving and renaming the folder is yours to do.
+- [x] **A home, for now.** Moved on 2026-12-19 to
+      `projects/000 - preparing to publish/xl2longtable`, to wait there with other
+      finished projects and be published as a batch. [`PUBLISH.md`](../PUBLISH.md)
+      at the root lists what is still open and what the batch step needs to know.
 - [ ] **Where it goes:** GitHub, your site, both, neither.
 
 ## 4. Write the parts of the story that are yours
