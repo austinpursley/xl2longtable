@@ -70,8 +70,8 @@ These are yours, and I have deliberately not done any of them.
       commit. A scan of every file, including inside the workbooks, finds no
       trace. Still there by design: your name as git commit author, and "Austin"
       in these documents. The sample data itself is all invented.
-- [ ] **A licence.** There is none, which legally means "all rights reserved".
-      MIT is the usual choice for a tool like this.
+- [x] **A licence.** MIT, added on 2026-12-19 at your request. The copyright line
+      in `LICENSE` uses your first name only; change it if you want your full name.
 - [ ] **A name and a home.** It is still in a folder called `000 - on hold`.
 - [ ] **Where it goes:** GitHub, your site, both, neither.
 

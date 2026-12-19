@@ -188,3 +188,7 @@ code wrote, character for character.
 | `tests/` | Test suite |
 | `docs/` | History of the project and the story of finishing it |
 | `archive/2022-original/` | The project as it was when it went on hold (author name and one class name redacted) |
+
+## License
+
+[MIT](LICENSE)
