@@ -80,11 +80,14 @@ These are yours, and I have deliberately not done any of them.
       `projects/000 - preparing to publish/xl2longtable`, to wait there with other
       finished projects and be published as a batch. [`PUBLISH.md`](../PUBLISH.md)
       at the root lists what is still open and what the batch step needs to know.
-- [ ] **Where it goes:** GitHub, your site, both, neither.
+- [x] **Where it goes:** both, decided 2026-12-19. The code is public on GitHub and the
+      project has a page at https://earth2austin.com/projects/xl2longtable.html.
 
 ## 4. Write the parts of the story that are yours
 
-[04-BLOG-DRAFT.md](04-BLOG-DRAFT.md) is a full draft. I wrote everything I could
+The essay draft is a full draft. (It was `04-BLOG-DRAFT.md` in this folder; on
+2026-12-19 it moved to the website's own folder as an unpublished draft, so that the
+public repository does not carry an unfinished essay with gaps in it.) I wrote everything I could
 vouch for: what was in the folder, what I did, what went wrong. I left marked
 gaps for everything I could not know, and I have not put feelings or memories in
 your mouth. The gaps are the post. Mostly they are:

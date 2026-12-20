@@ -11,6 +11,8 @@ __pycache__/
 3_latex/*.lot
 # Excel lock files
 ~$*
+# local safety copies made before publishing (full original history; not for the public repo)
+.backup/
 # editor swap files
 *.swp
 *.swo

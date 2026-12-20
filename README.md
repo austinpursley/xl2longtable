@@ -11,7 +11,8 @@ the formatting by hand.
 
 Started in 2021 as `latex-py-auto-tables`, put on hold in 2022, finished and
 renamed in December 2026 by an AI.
-[The story is in `docs/`](docs/04-BLOG-DRAFT.md).
+[The project page](https://earth2austin.com/projects/xl2longtable.html) tells the story;
+the working notes behind it are in [`docs/`](docs/).
 
 ## Quick start
 
