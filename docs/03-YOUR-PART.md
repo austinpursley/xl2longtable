@@ -3,6 +3,10 @@
 *Written 2026-12-19 by Claude, for Austin. This is the hand-back: what only you can
 do from here, in the order I would do it.*
 
+*Status, 2026-12-21: published 2026-12-19; the repository is public on GitHub. This page is
+the hand-back as it was; the open items are kept up to date in one place,
+[`PUBLISH.md`](../PUBLISH.md) under "Still open".*
+
 The code is finished and tested. What is left is everything that needs the
 person whose project it is: checking my guesses against your memory, deciding
 what happens to it, and telling the story.
@@ -62,7 +66,8 @@ These are yours, and I have deliberately not done any of them.
 - [x] **Version control.** Done on 2026-12-19 at your request. The folder is a git
       repository on branch `main`: the 2022 original is the first commit, the
       completion the second, then the licence and your corrections. There is no
-      remote and nothing has been pushed.
+      remote and nothing has been pushed. *(Superseded: pushed to a public GitHub
+      repository on 2026-12-19.)*
 - [x] **Privacy check before publishing.** Done on 2026-12-19 at your request, in the
       archive as well as the live files:
       your name is out of every code header; the private class name is replaced
@@ -80,6 +85,8 @@ These are yours, and I have deliberately not done any of them.
       `projects/000 - preparing to publish/xl2longtable`, to wait there with other
       finished projects and be published as a batch. [`PUBLISH.md`](../PUBLISH.md)
       at the root lists what is still open and what the batch step needs to know.
+      *(Superseded: that holding folder is gone; the project now lives in
+      `2026-claude-experiments/xl2longtable`.)*
 - [x] **Where it goes:** both, decided 2026-12-19. The code is public on GitHub and the
       project has a page at https://earth2austin.com/projects/xl2longtable.html.
 
@@ -87,7 +94,9 @@ These are yours, and I have deliberately not done any of them.
 
 The essay draft is a full draft. (It was `04-BLOG-DRAFT.md` in this folder; on
 2026-12-19 it moved to the website's own folder as an unpublished draft, so that the
-public repository does not carry an unfinished essay with gaps in it.) I wrote everything I could
+public repository does not carry an unfinished essay with gaps in it. Since
+2026-12-20 it is part of the project page itself, in parts only the website's
+local preview shows.) I wrote everything I could
 vouch for: what was in the folder, what I did, what went wrong. I left marked
 gaps for everything I could not know, and I have not put feelings or memories in
 your mouth. The gaps are the post. Mostly they are:

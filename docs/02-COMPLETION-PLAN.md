@@ -187,7 +187,8 @@ For the record, since the point of these documents is an honest account:
   `\providecommand`, so if both are loaded the class's definitions win.
 - XeLaTeX and LuaLaTeX. Only pdfLaTeX was run.
 - Anything in "Deliberately out of scope" above.
-- Nothing published. That is Austin's to do.
+- Nothing published. That is Austin's to do. *(Superseded: published 2026-12-19;
+  see [`PUBLISH.md`](../PUBLISH.md).)*
 
 ### After hand-back
 

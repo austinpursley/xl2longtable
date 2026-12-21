@@ -1,7 +1,8 @@
 # Publishing manifest
 
-Written for the step that wrapped up the projects in `000 - preparing to publish`.
-That step ran on 2026-12-19: this project is published. The table is kept as the
+Written for the step that wrapped up the projects in `000 - preparing to publish`
+(a holding folder that no longer exists; this project now lives in
+`2026-claude-experiments/xl2longtable`). That step ran on 2026-12-19: this project is published. The table is kept as the
 record of what went where.
 
 | Field | Value |
@@ -15,16 +16,18 @@ record of what went where.
 | tags | python, latex, excel, tables, ai-finished |
 | thumbnail | `docs/images/sample-page-4.png` |
 | project page | https://earth2austin.com/projects/xl2longtable.html (factual, drafted by the AI) |
-| post draft | not in this repository: it moved to the website's own folder as an unpublished draft (`content/projects/2026-12-19-xl2longtable-story.md`), so the unfinished essay is not public |
+| post draft | not in this repository: it is part of the project page in the website's own folder (`content/projects/2026-12-19-xl2longtable.md`), in parts that only the local preview shows, so the unfinished essay is not public |
 | started / finished | 2021-12 / 2026-12 |
 
 ## Still open
 
 Publishing went ahead with these open, on Austin's say-so. None of them blocks using the tool.
 
-- [ ] Fill the `[AUSTIN: …]` gaps in the essay draft (now in the website folder, see above)
+- [ ] Fill the `[AUSTIN: …]` gaps in the essay draft (now part of the project page in the website folder, see above)
       and rewrite the passages drafted from your answers
-- [ ] Compile once on a real LaTeX (Overleaf or a local install)
+- [ ] Compile once on a real LaTeX (Overleaf or a local install). Then regenerate
+      `3_latex/document.pdf` and `docs/images/sample-page-*.png`, which were made with
+      bitmap fonts, and any copies of them on the website
 - [ ] Try it on one real spreadsheet
 - [ ] Decide whether the copyright line in `LICENSE` should carry your full name
 
